@@ -1,0 +1,12 @@
+{
+    "name": "coml",
+    "displayName": "Crash On Mod Load",
+    "author": "星雨Constellation",
+    "version": "0.0.1",
+    "description": "加载mod就崩溃",
+    "minGameVersion": "160",
+    "hideInBrowser": true,
+    "hidden": false,
+    "java": true,
+    "main": "coml.COMLMod"
+}
